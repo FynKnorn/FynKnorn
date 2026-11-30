@@ -5,7 +5,7 @@
 Ich werte offene Daten aus und bereite sie so auf, dass man sie auch ohne Fachwissen versteht.
 Was ich herausfinde, prüfe ich gegen andere Quellen, bevor es in einen Bericht kommt.
 
-🌐 Berichte, Karten und Kontakt auf **[fyn-knorn.netlify.app](https://fyn-knorn.netlify.app)**
+🌐 Berichte, Karten und Kontakt auf **[fynknorn.de](https://fynknorn.de)**
 
 ## Reihe „Leipzig in Daten“
 
@@ -19,8 +19,8 @@ Was ich herausfinde, prüfe ich gegen andere Quellen, bevor es in einen Bericht 
 </p>
 
 Ein Klick auf eine Karte führt zum Code. Die Berichte gibt es zum Lesen auf der Website
-([Wandel der Ortsteile](https://fyn-knorn.netlify.app/wandel-der-ortsteile/) · [Entsiegelungspotenziale](https://fyn-knorn.netlify.app/entsiegelung/) ·
-[Nächtliche Erreichbarkeit](https://fyn-knorn.netlify.app/naechtliche-erreichbarkeit/)).
+([Wandel der Ortsteile](https://fynknorn.de/wandel-der-ortsteile/) · [Entsiegelungspotenziale](https://fynknorn.de/entsiegelung/) ·
+[Nächtliche Erreichbarkeit](https://fynknorn.de/naechtliche-erreichbarkeit/)).
 
 ## Reihe „Gesundheit in Daten“
 
@@ -38,7 +38,7 @@ Python (pandas, GeoPandas, Rasterio, scikit-learn, PyTorch) · SQL · R · QGIS 
 I am a Data Science master's student at Leipzig University. I analyse open data and present
 the results so that people without a technical background can follow them. Every finding is
 checked against other sources before it goes into a report. The reports are in German, and
-each repository has an English summary. More at [fyn-knorn.netlify.app](https://fyn-knorn.netlify.app).
+each repository has an English summary. More at [fynknorn.de](https://fynknorn.de).
 
 </details>
 
