@@ -1,13 +1,11 @@
 # Fyn Knorn
 
-**Data Science (M.Sc.) an der Universität Leipzig** · Stadtdaten, Geodaten und Stadtklima
+**Data Science (M.Sc.) an der Universität Leipzig** · Datenanalyse, Geodaten und maschinelles Lernen
 
-Ich werte offene Daten über Städte aus, vor allem über Leipzig: Wie verändern sich die Viertel,
-wo lohnt es sich zu entsiegeln, wie kommt man nachts nach Hause? Jedes Projekt prüfe ich von Hand
-gegen andere Quellen und schreibe die Ergebnisse als Bericht auf, den man auch ohne Fachwissen
-versteht.
+Ich werte offene Daten aus und bereite sie so auf, dass man sie auch ohne Fachwissen versteht.
+Was ich herausfinde, prüfe ich gegen andere Quellen, bevor es in einen Bericht kommt.
 
-🌐 **[fyn-knorn.netlify.app](https://fyn-knorn.netlify.app)**: Berichte, Karten und Kontakt
+🌐 Berichte, Karten und Kontakt auf **[fyn-knorn.netlify.app](https://fyn-knorn.netlify.app)**
 
 ## Reihe „Leipzig in Daten“
 
@@ -40,7 +38,7 @@ Optimierer verteilt 1000 Bäume dorthin, wo sie den meisten Menschen nützen.<br
 <td><a href="https://github.com/FynKnorn/leipzig-oepnv-anbindung"><img src="assets/oepnv.webp" width="280" alt="Erreichbarkeit ab Hauptbahnhof mit Rad, am Tag und in der Nacht"></a></td>
 <td>
 <b>Nr. 3 · Nächtliche Erreichbarkeit 2026</b><br>
-Nachts rückt Leipzig auseinander: 38 statt 28 Minuten bis nach Hause. Reisezeiten von Tür zu
+Nachts rückt Leipzig auseinander, der Heimweg dauert 38 statt 28 Minuten. Reisezeiten von Tür zu
 Tür aus dem GTFS-Fahrplan für jede Stunde der Woche, dazu Szenarien für das Nachtnetz.<br>
 <sub>Python · GTFS · GeoPandas · Folium</sub><br>
 <a href="https://github.com/FynKnorn/leipzig-oepnv-anbindung">Code</a> ·
@@ -82,10 +80,9 @@ Python (pandas, GeoPandas, Rasterio, scikit-learn, PyTorch) · SQL · R · QGIS 
 <details>
 <summary>English summary</summary>
 
-I am a Data Science master's student at Leipzig University, working with open urban data:
-how neighbourhoods change, where unsealing paved surfaces would cool the city most, and how
-well public transport works at night. Every project is checked by hand against other sources
-and ends in a plain-language report. The reports are in German; each repository has an
-English summary. More at [fyn-knorn.netlify.app](https://fyn-knorn.netlify.app).
+I am a Data Science master's student at Leipzig University. I analyse open data and present
+the results so that people without a technical background can follow them. Every finding is
+checked against other sources before it goes into a report. The reports are in German, and
+each repository has an English summary. More at [fyn-knorn.netlify.app](https://fyn-knorn.netlify.app).
 
 </details>
